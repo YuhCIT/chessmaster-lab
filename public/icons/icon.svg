@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#3a3733"/>
+      <stop offset="100%" stop-color="#22201d"/>
+    </linearGradient>
+    <linearGradient id="pawn" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#a3d160"/>
+      <stop offset="55%" stop-color="#81b64c"/>
+      <stop offset="100%" stop-color="#5d8c37"/>
+    </linearGradient>
+  </defs>
+  <rect width="512" height="512" rx="108" fill="url(#bg)"/>
+  <rect x="24" y="24" width="464" height="464" rx="88" fill="none" stroke="#46433e" stroke-width="6"/>
+  <path d="M256 84a62 62 0 0 0-48 101 86 86 0 0 0-26 62c0 22 9 41 23 55-41 21-83 68-89 120h280c-6-52-48-99-89-120 14-14 23-33 23-55a86 86 0 0 0-26-62 62 62 0 0 0-48-101z" fill="url(#pawn)" stroke="#3b5e25" stroke-width="14" stroke-linejoin="round"/>
+  <rect x="108" y="408" width="296" height="42" rx="21" fill="#45753c"/>
+  <ellipse cx="230" cy="134" rx="22" ry="14" fill="#d9f2a8" opacity="0.65"/>
+</svg>
